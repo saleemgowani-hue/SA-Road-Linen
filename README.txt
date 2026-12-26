@@ -35,6 +35,6 @@ BACKUP
 - Laptop par saara data lr.db file mein hai. Roz ya hafte mein is file ki copy pen drive par rakhein.
 
 ONLINE CHALANA HO (Streamlit Cloud)
-- Folder ki saari files (fonts folder aur logo.png bhi) GitHub par daalein, secrets.toml aur lr.db kabhi nahi.
+- Folder ki saari files (logo.png bhi) GitHub par daalein, secrets.toml aur lr.db kabhi nahi.
 - LR surakshit rakhne ke liye SUPABASE_SETUP.txt karein. QR se LR kholne ke liye "App ka online link" bharein.
 - Online mein signature.png GitHub par hi daalein; app se upload ki photo restart par hat jaati hai.
